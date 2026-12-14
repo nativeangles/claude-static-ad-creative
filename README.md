@@ -58,7 +58,7 @@ Use it for any request involving:
 In Claude Code:
 
 ```
-/plugin marketplace add Virupakshaindra123/claude-static-ad-creative
+/plugin marketplace add nativeangles/claude-static-ad-creative
 /plugin install static-ad-creative
 ```
 
